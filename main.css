@@ -1,0 +1,29 @@
+p {
+    font-size: 16px;
+    text-align: right;
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    margin: 3px 3px 2px 1px;
+    width: 237px;
+    height: 25px;
+}
+.t1, .t2, .t3, .t4, .t5 {
+    font-size: 16px;
+    text-align: left;
+    justify-content: space-between;
+}
+.smallButton{
+    font-size: 16px;
+    text-align: center;
+    width:60px;
+    height: 25px;
+    margin-top: 1px;
+}
+.bigButton{
+    font-size: 16px;
+    text-align: center;
+    width: 125px;
+    height: 25px;
+    margin-top: 2px;
+}
